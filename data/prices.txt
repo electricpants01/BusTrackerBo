@@ -6356,3 +6356,402 @@
 2026-11-09T14:45:16Z	uyuni	potosi	2026-11-16	Trans ATL Grevalug	140.00	BOB	ticketsbolivia-travel
 2026-11-09T14:45:16Z	uyuni	potosi	2026-11-16	Linea Emperador	130.00	BOB	ticketsbolivia-travel
 2026-11-09T14:45:16Z	uyuni	potosi	2026-11-16	Expreso 11 de Julio	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-17	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-17	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-17	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-18	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-18	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-18	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-19	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-19	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-19	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-20	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-20	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-20	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-21	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-21	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-21	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-22	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-22	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-22	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-23	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-23	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	santa-cruz	la-paz	2026-11-23	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-17	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-17	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-17	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-18	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-18	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-18	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-19	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-19	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-19	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-20	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-20	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-20	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-21	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-21	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-21	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-22	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-22	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-22	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-23	Transportes el Dorado	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-23	Trans Copacabana S.A.	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	santa-cruz	2026-11-23	Trans Copacabana 1 MEM	380.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-17	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-17	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-17	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-17	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-18	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-18	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-18	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-18	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-19	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-19	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-19	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-19	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-20	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-20	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-20	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-20	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-21	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-21	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-21	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-21	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-22	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-22	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-22	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-22	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-23	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-23	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-23	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	sucre	2026-11-23	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-17	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-17	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-17	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-17	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-18	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-18	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-18	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-18	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-19	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-19	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-19	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-19	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-20	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-20	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-20	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-20	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-21	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-21	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-21	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-21	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-22	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-22	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-22	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-22	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-23	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-23	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-23	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	la-paz	potosi	2026-11-23	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-17	Transportes el Dorado	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-17	Trans Copacabana S.A.	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-17	Trans Copacabana 1 MEM	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-17	Flota Bolivia	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-18	Transportes el Dorado	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-18	Trans Copacabana S.A.	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-18	Trans Copacabana 1 MEM	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-18	Flota Bolivia	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-19	Transportes el Dorado	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-19	Trans Copacabana S.A.	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-19	Trans Copacabana 1 MEM	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-19	Flota Bolivia	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-20	Transportes el Dorado	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-20	Trans Copacabana S.A.	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-20	Trans Copacabana 1 MEM	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-20	Flota Bolivia	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-21	Transportes el Dorado	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-21	Trans Copacabana S.A.	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-21	Trans Copacabana 1 MEM	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-21	Flota Bolivia	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-22	Transportes el Dorado	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-22	Trans Copacabana S.A.	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-22	Trans Copacabana 1 MEM	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-22	Flota Bolivia	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-23	Transportes el Dorado	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-23	Trans Copacabana S.A.	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-23	Trans Copacabana 1 MEM	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	cochabamba	la-paz	2026-11-23	Flota Bolivia	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-17	Transportes Sama	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-17	Trans Copacabana S.A.	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-17	Lince SRL	350.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-18	Transportes Sama	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-18	Trans Copacabana S.A.	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-18	Lince SRL	350.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-19	Transportes Sama	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-19	Trans Copacabana S.A.	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-19	Lince SRL	350.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-20	Transportes Sama	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-20	Trans Copacabana S.A.	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-20	Lince SRL	350.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-21	Transportes Sama	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-21	Trans Copacabana S.A.	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-21	Lince SRL	350.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-22	Transportes Sama	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-22	Trans Copacabana S.A.	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-22	Lince SRL	350.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-23	Transportes Sama	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-23	Trans Copacabana S.A.	440.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	santa-cruz	2026-11-23	Lince SRL	350.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-17	Transportes Sama	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-17	Trans Copacabana S.A.	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-17	Buses Royal Bolivia	410.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-18	Transportes Sama	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-18	Trans Copacabana S.A.	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-18	Buses Royal Bolivia	410.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-19	Transportes Sama	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-19	Trans Copacabana S.A.	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-19	Buses Royal Bolivia	410.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-20	Transportes Sama	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-20	Trans Copacabana S.A.	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-20	Buses Royal Bolivia	410.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-21	Transportes Sama	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-21	Trans Copacabana S.A.	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-21	Buses Royal Bolivia	410.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-22	Transportes Sama	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-22	Trans Copacabana S.A.	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-22	Buses Royal Bolivia	410.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-23	Transportes Sama	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-23	Trans Copacabana S.A.	450.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	tarija	la-paz	2026-11-23	Buses Royal Bolivia	410.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-17	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-17	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-17	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-17	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-17	Expreso Tequila Pluss	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-18	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-18	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-18	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-18	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-18	Expreso Tequila Pluss	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-19	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-19	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-19	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-19	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-19	Expreso Tequila Pluss	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-20	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-20	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-20	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-20	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-20	Expreso Tequila Pluss	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-21	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-21	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-21	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-21	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-21	Expreso Tequila Pluss	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-22	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-22	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-22	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-22	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-22	Expreso Tequila Pluss	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-23	Transportes el Dorado	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-23	Trans Copacabana S.A.	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-23	Trans Copacabana 1 MEM	310.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-23	Flota Emperador	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	la-paz	2026-11-23	Expreso Tequila Pluss	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-17	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-17	Trans Emperador	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-18	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-18	Trans Emperador	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-19	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-19	Trans Emperador	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-20	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-20	Trans Emperador	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-21	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-21	Trans Emperador	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-22	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-22	Trans Emperador	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-23	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	potosi	2026-11-23	Trans Emperador	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-17	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-17	Autobuses Emperador	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-17	6 de Octubre	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-18	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-18	Autobuses Emperador	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-18	6 de Octubre	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-19	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-19	Autobuses Emperador	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-19	6 de Octubre	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-20	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-20	Autobuses Emperador	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-20	6 de Octubre	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-21	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-21	Autobuses Emperador	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-21	6 de Octubre	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-22	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-22	Autobuses Emperador	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-22	6 de Octubre	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-23	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-23	Autobuses Emperador	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	sucre	uyuni	2026-11-23	6 de Octubre	240.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-17	Trans Aroma	60.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-17	Pullman Bolivia	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-17	Flota Urus	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-18	Trans Aroma	60.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-18	Pullman Bolivia	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-18	Flota Urus	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-19	Trans Aroma	60.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-19	Pullman Bolivia	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-19	Flota Urus	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-20	Trans Aroma	60.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-20	Pullman Bolivia	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-20	Flota Urus	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-21	Trans Aroma	60.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-21	Pullman Bolivia	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-21	Flota Urus	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-22	Trans Aroma	60.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-22	Pullman Bolivia	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-22	Flota Urus	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-23	Trans Aroma	60.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-23	Pullman Bolivia	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	oruro	la-paz	2026-11-23	Flota Urus	70.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-17	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-17	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-17	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-17	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-18	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-18	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-18	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-18	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-19	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-19	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-19	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-19	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-20	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-20	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-20	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-20	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-21	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-21	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-21	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-21	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-22	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-22	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-22	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-22	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-23	Transportes el Dorado	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-23	Trans Copacabana S.A.	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-23	Trans Copacabana 1 MEM	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	la-paz	2026-11-23	Linea Emperador	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-17	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-17	Trans Emperador	50.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-18	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-18	Trans Emperador	50.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-19	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-19	Trans Emperador	50.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-20	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-20	Trans Emperador	50.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-21	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-21	Trans Emperador	50.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-22	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-22	Trans Emperador	50.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-23	Transtin Dil Rey	80.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	potosi	sucre	2026-11-23	Trans Emperador	50.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-17	Trans Titicaca	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-17	Trans Omar	320.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-17	Panasur	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-17	Flota Arequipa	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-17	Cruz del Norte	200.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-17	Cisne Bus Uyuni	270.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-17	Autobuses Emperador	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-17	25 de diciembre uyuni	160.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-18	Trans Titicaca	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-18	Trans Omar	320.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-18	Panasur	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-18	Flota Arequipa	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-18	Cruz del Norte	200.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-18	Cisne Bus Uyuni	270.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-18	Autobuses Emperador	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-18	25 de diciembre uyuni	160.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-19	Trans Titicaca	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-19	Trans Omar	320.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-19	Panasur	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-19	Flota Arequipa	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-19	Cruz del Norte	200.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-19	Cisne Bus Uyuni	270.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-19	Autobuses Emperador	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-19	25 de diciembre uyuni	160.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-20	Trans Titicaca	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-20	Trans Omar	320.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-20	Panasur	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-20	Flota Arequipa	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-20	Cruz del Norte	200.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-20	Cisne Bus Uyuni	270.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-20	Autobuses Emperador	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-20	25 de diciembre uyuni	160.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-21	Trans Titicaca	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-21	Trans Omar	320.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-21	Panasur	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-21	Flota Arequipa	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-21	Cruz del Norte	200.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-21	Cisne Bus Uyuni	270.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-21	Autobuses Emperador	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-21	25 de diciembre uyuni	160.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-22	Trans Titicaca	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-22	Trans Omar	320.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-22	Panasur	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-22	Flota Arequipa	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-22	Cruz del Norte	200.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-22	Cisne Bus Uyuni	270.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-22	Autobuses Emperador	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-22	25 de diciembre uyuni	160.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-23	Trans Titicaca	280.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-23	Trans Omar	320.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-23	Panasur	220.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-23	Flota Arequipa	230.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-23	Cruz del Norte	200.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-23	Cisne Bus Uyuni	270.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-23	Autobuses Emperador	180.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	la-paz	2026-11-23	25 de diciembre uyuni	160.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	sucre	2026-11-17	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	sucre	2026-11-18	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	sucre	2026-11-19	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	sucre	2026-11-20	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	sucre	2026-11-21	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	sucre	2026-11-22	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	sucre	2026-11-23	Exp. 11 de Julio	250.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-17	Trans Turismo ZC American	140.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-17	Trans Quijarro	150.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-17	Trans ATL Grevalug	100.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-17	Linea Emperador	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-17	Expreso 11 de Julio	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-18	Trans Turismo ZC American	140.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-18	Trans Quijarro	150.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-18	Trans ATL Grevalug	100.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-18	Linea Emperador	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-18	Expreso 11 de Julio	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-19	Trans Turismo ZC American	140.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-19	Trans Quijarro	150.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-19	Trans ATL Grevalug	100.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-19	Linea Emperador	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-19	Expreso 11 de Julio	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-20	Trans Turismo ZC American	140.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-20	Trans Quijarro	150.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-20	Trans ATL Grevalug	100.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-20	Linea Emperador	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-20	Expreso 11 de Julio	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-21	Trans Turismo ZC American	140.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-21	Trans Quijarro	150.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-21	Trans ATL Grevalug	100.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-21	Linea Emperador	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-21	Expreso 11 de Julio	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-22	Trans Turismo ZC American	140.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-22	Trans Quijarro	150.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-22	Trans ATL Grevalug	100.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-22	Linea Emperador	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-22	Expreso 11 de Julio	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-23	Trans Turismo ZC American	140.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-23	Trans Quijarro	150.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-23	Trans ATL Grevalug	100.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-23	Linea Emperador	130.00	BOB	ticketsbolivia-travel
+2026-11-16T14:21:18Z	uyuni	potosi	2026-11-23	Expreso 11 de Julio	130.00	BOB	ticketsbolivia-travel
